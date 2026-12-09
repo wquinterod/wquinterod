@@ -22,3 +22,30 @@ if (tipButton && tipText) {
             : "Show another tip →";
     });
 }
+
+// Week 16: open gallery images without creating extra browser tabs.
+const preview = document.querySelector("#gallery-preview");
+const previewImage = document.querySelector("#preview-image");
+const previewCaption = document.querySelector("#preview-caption");
+const closePreview = document.querySelector("#close-preview");
+
+if (preview && previewImage && previewCaption && closePreview && typeof preview.showModal === "function") {
+    let lastGalleryLink;
+    document.querySelectorAll(".gallery-card a").forEach(function (link) {
+        link.addEventListener("click", function (event) {
+            if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+            event.preventDefault();
+            lastGalleryLink = link;
+            previewImage.src = link.href;
+            previewImage.alt = link.querySelector("img").alt;
+            previewCaption.textContent = link.closest("figure").querySelector("figcaption strong").textContent;
+            preview.showModal();
+        });
+    });
+    closePreview.addEventListener("click", function () {
+        preview.close();
+    });
+    preview.addEventListener("close", function () {
+        if (lastGalleryLink) lastGalleryLink.focus();
+    });
+}
