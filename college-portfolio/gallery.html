@@ -24,15 +24,15 @@
     </div>
 </header>
 <main><!-- My page heading has a gradient background image. -->
-<section class="page-heading gallery-banner"><p class="eyebrow">PROGRESS GALLERY</p><h1>How my homepage has changed</h1><p>I started with basic sections. Each week, I added something new. These are pictures of the pages I made for class. I kept these screenshots as the history of my design changes.</p></section>
+<section class="page-heading gallery-banner"><p class="eyebrow">PROGRESS GALLERY</p><h1>How my homepage has changed</h1><p>I started with basic sections. Each week, I added something new. These are pictures of the pages I made for class. Select any screenshot to see a larger version. I kept these screenshots as the history of my design changes.</p></section>
 <section class="section"><!-- These six screenshots are the original history of my class work. -->
 <div class="gallery">
-<figure class="gallery-card"><a href="screenshots/week3.webp" target="_blank"><img src="screenshots/week3.webp" alt="Screenshot of my simple Week 3 homepage"></a><figcaption><strong>Week 3</strong><span>I built my first homepage with sections and links.</span></figcaption></figure>
-<figure class="gallery-card"><a href="screenshots/week4.webp" target="_blank"><img src="screenshots/week4.webp" alt="Screenshot of my Week 4 homepage with cards and Flexbox"></a><figcaption><strong>Week 4</strong><span>I added the WQ logo, a navigation bar, cards, and Flexbox.</span></figcaption></figure>
-<figure class="gallery-card"><a href="screenshots/week5-first-version.webp" target="_blank"><img src="screenshots/week5-first-version.webp" alt="Screenshot of my first Week 5 homepage design"></a><figcaption><strong>Week 5: first draft</strong><span>I improved colors and spacing, then decided the site needed separate pages.</span></figcaption></figure>
-<figure class="gallery-card"><a href="screenshots/week5-final.webp" target="_blank"><img src="screenshots/week5-final.webp" alt="Screenshot of my new multi-page homepage"></a><figcaption><strong>Week 5: new design</strong><span>I added real pages, a gallery, more images, and a working note form.</span></figcaption></figure>
-<figure class="gallery-card"><a href="screenshots/week6-desktop.webp" target="_blank"><img src="screenshots/week6-desktop.webp" alt="Screenshot of my Week 6 homepage with CSS Grid"></a><figcaption><strong>Week 6: CSS Grid</strong><span>I added a three-column layout with five blocks. The featured block spans two columns.</span></figcaption></figure>
-<figure class="gallery-card"><a href="screenshots/week6-mobile.webp" target="_blank"><img src="screenshots/week6-mobile.webp" alt="Screenshot of my Week 6 homepage on a small screen"></a><figcaption><strong>Week 6: mobile view</strong><span>The Grid blocks stack in one column on a smaller screen.</span></figcaption></figure>
+<figure class="gallery-card"><a href="screenshots/week3.webp"><img src="screenshots/week3.webp" alt="Screenshot of my simple Week 3 homepage"></a><figcaption><strong>Week 3</strong><span>I built my first homepage with sections and links.</span></figcaption></figure>
+<figure class="gallery-card"><a href="screenshots/week4.webp"><img src="screenshots/week4.webp" alt="Screenshot of my Week 4 homepage with cards and Flexbox"></a><figcaption><strong>Week 4</strong><span>I added the WQ logo, a navigation bar, cards, and Flexbox.</span></figcaption></figure>
+<figure class="gallery-card"><a href="screenshots/week5-first-version.webp"><img src="screenshots/week5-first-version.webp" alt="Screenshot of my first Week 5 homepage design"></a><figcaption><strong>Week 5: first draft</strong><span>I improved colors and spacing, then decided the site needed separate pages.</span></figcaption></figure>
+<figure class="gallery-card"><a href="screenshots/week5-final.webp"><img src="screenshots/week5-final.webp" alt="Screenshot of my new multi-page homepage"></a><figcaption><strong>Week 5: new design</strong><span>I added real pages, a gallery, more images, and a working note form.</span></figcaption></figure>
+<figure class="gallery-card"><a href="screenshots/week6-desktop.webp"><img src="screenshots/week6-desktop.webp" alt="Screenshot of my Week 6 homepage with CSS Grid"></a><figcaption><strong>Week 6: CSS Grid</strong><span>I added a three-column layout with five blocks. The featured block spans two columns.</span></figcaption></figure>
+<figure class="gallery-card"><a href="screenshots/week6-mobile.webp"><img src="screenshots/week6-mobile.webp" alt="Screenshot of my Week 6 homepage on a small screen"></a><figcaption><strong>Week 6: mobile view</strong><span>The Grid blocks stack in one column on a smaller screen.</span></figcaption></figure>
 </div></section>
 <section class="paper" style="margin-top:30px;background:linear-gradient(135deg,#ffffff,#eef7f4);border-top:4px solid #328c94">
 <h2>Image Optimization Record</h2>
@@ -41,5 +41,11 @@
 </section>
 <section class="callout"><div><h2>Which version do you like best?</h2><p>Use the form to leave a note. This class project saves the note in your browser.</p></div><a class="button" href="contact.html">Go to the form →</a></section></main>
 <footer><p>Made by Wilson Quintero • Learning one step at a time</p><a href="#top">Back to top ↑</a></footer>
+<dialog id="gallery-preview" class="gallery-preview" aria-label="Larger gallery image">
+    <button id="close-preview" class="clear-button" type="button">Close ×</button>
+    <img id="preview-image" alt="">
+    <p id="preview-caption"></p>
+</dialog>
+<script src="script.js" defer></script>
 </body>
 </html>
