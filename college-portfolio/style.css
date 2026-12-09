@@ -6,7 +6,7 @@
     --text: #24344a;
     --heading: #163d47;
     --navy: #163d47;
-    --blue: #328c94;
+    --blue: #276d75;
     --teal: #d8a86b;
     --teal-soft: #f1e4d0;
     --line: #dcd9d0;
@@ -106,7 +106,7 @@ main {
 .hero {
     position: relative;
     min-height: 450px;
-    background-image: linear-gradient(90deg, rgba(14,46,55,.97) 0%, rgba(29,99,106,.83) 45%, rgba(216,168,107,.24) 100%), url("images/hero-tech.svg");
+    background-image: linear-gradient(90deg, rgba(14,46,55,.97) 0%, rgba(29,99,106,.83) 45%, rgba(22,61,71,.60) 100%), url("images/hero-tech.svg");
     background-position: center;
     background-size: cover;
     background-repeat: no-repeat;
@@ -126,7 +126,7 @@ main {
 .hero-image { display: none; }
 
 .page-intro {
-    background: linear-gradient(110deg, rgba(22,61,71,.94), rgba(50,140,148,.74) 55%, rgba(216,168,107,.38)), url("images/about-tech.svg") center/cover no-repeat;
+    background: linear-gradient(110deg, rgba(22,61,71,.94), rgba(50,140,148,.74) 55%, rgba(22,61,71,.65)), url("images/about-tech.svg") center/cover no-repeat;
 }
 .page-intro > div { flex: 1; }
 .page-intro > img {
@@ -167,7 +167,7 @@ main {
 }
 .button-outline:hover { color: white; background: rgba(255,255,255,.18); }
 
-.section { margin-top: 46px; }
+.section { margin-top: 56px; }
 .section > h2 {
     display: inline-block;
     padding-bottom: 10px;
@@ -208,10 +208,10 @@ main {
     align-items: center;
     flex-wrap: wrap;
     gap: 20px;
-    margin-top: 46px;
+    margin-top: 56px;
     padding: 30px;
     color: white;
-    background: linear-gradient(120deg, #163d47 0%, #328c94 62%, #bd8f59 100%);
+    background: linear-gradient(120deg, #163d47 0%, #205762 62%, #276d75 100%);
     border-radius: 20px;
     box-shadow: var(--shadow);
 }
@@ -276,10 +276,10 @@ main {
 
 /* My three-picture technology gallery on the home page. */
 .tech-gallery {
-    margin-top: 46px;
+    margin-top: 56px;
     padding: 30px;
     border-radius: 24px;
-    background: linear-gradient(135deg, #081728 0%, #113f8f 55%, #d8a86b 100%);
+    background: linear-gradient(135deg, #12333c 0%, #205762 55%, #276d75 100%);
     color: white;
     box-shadow: var(--shadow);
 }
@@ -441,19 +441,19 @@ footer a { color: #fff0d6; }
 /* Each page uses its own relevant background picture with the same gradient.
    I kept the same text style and colors to make the pages consistent. */
 .page-intro { min-height: 340px; color: #ffffff; background-image:
-    linear-gradient(90deg, rgba(16,56,65,.97) 0%, rgba(36,106,113,.83) 52%, rgba(216,168,107,.20) 100%),
+    linear-gradient(90deg, rgba(16,56,65,.97) 0%, rgba(36,106,113,.83) 52%, rgba(22,61,71,.65) 100%),
     url("images/about-tech.svg"); background-size: cover; background-position: center; }
 .page-intro h1, .page-intro .eyebrow { color: #ffffff; }
 .page-intro > div { max-width: 580px; position: relative; z-index: 1; }
 .page-intro > img { display: none; } /* The illustration is now a full background. */
-.page-intro.about-banner { background-image: linear-gradient(90deg, rgba(16,56,65,.97),rgba(36,106,113,.78) 52%,rgba(216,168,107,.20)),url("images/about-tech.svg"); }
-.page-intro.hobbies-banner { background-image: linear-gradient(90deg, rgba(16,56,65,.97),rgba(36,106,113,.78) 52%,rgba(216,168,107,.20)),url("images/games.svg"); }
-.page-intro.goals-banner { background-image: linear-gradient(90deg, rgba(16,56,65,.97),rgba(36,106,113,.78) 52%,rgba(216,168,107,.20)),url("images/goals-tech.svg"); }
-.page-intro.sites-banner { background-image: linear-gradient(90deg, rgba(16,56,65,.97),rgba(36,106,113,.78) 52%,rgba(216,168,107,.20)),url("images/sites-tech.svg"); }
+.page-intro.about-banner { background-image: linear-gradient(90deg, rgba(16,56,65,.97),rgba(36,106,113,.78) 52%,rgba(22,61,71,.65)),url("images/about-tech.svg"); }
+.page-intro.hobbies-banner { background-image: linear-gradient(90deg, rgba(16,56,65,.97),rgba(36,106,113,.78) 52%,rgba(22,61,71,.65)),url("images/games.svg"); }
+.page-intro.goals-banner { background-image: linear-gradient(90deg, rgba(16,56,65,.97),rgba(36,106,113,.78) 52%,rgba(22,61,71,.65)),url("images/goals-tech.svg"); }
+.page-intro.sites-banner { background-image: linear-gradient(90deg, rgba(16,56,65,.97),rgba(36,106,113,.78) 52%,rgba(22,61,71,.65)),url("images/sites-tech.svg"); }
 .page-heading.gallery-banner, .page-heading.contact-banner { max-width: none; min-height: 290px; padding: 48px;
     border-radius: 24px; color: #ffffff; background-size: cover; background-position: center; }
-.page-heading.gallery-banner { background-image: linear-gradient(90deg,rgba(16,56,65,.97),rgba(36,106,113,.80) 55%,rgba(216,168,107,.18)),url("images/gallery.svg"); }
-.page-heading.contact-banner { background-image: linear-gradient(90deg,rgba(16,56,65,.95),rgba(36,106,113,.82) 55%,rgba(121,197,185,.14)),url("images/contact-tech.svg"); }
+.page-heading.gallery-banner { background-image: linear-gradient(90deg,rgba(16,56,65,.97),rgba(36,106,113,.80) 55%,rgba(22,61,71,.65)),url("images/gallery.svg"); }
+.page-heading.contact-banner { background-image: linear-gradient(90deg,rgba(16,56,65,.95),rgba(36,106,113,.82) 55%,rgba(22,61,71,.65)),url("images/contact-tech.svg"); }
 .page-heading.gallery-banner h1,.page-heading.gallery-banner .eyebrow,
 .page-heading.contact-banner h1,.page-heading.contact-banner .eyebrow { color: white; }
 /* My email button opens the visitor's email program. */
@@ -491,3 +491,45 @@ footer a { color: #fff0d6; }
     .coding-tip { align-items: stretch; flex-direction: column; padding: 20px; }
     .coding-tip-button { align-self: flex-start; }
 }
+
+/* Week 16: I used the peer feedback to improve spacing and readability. */
+nav { flex-wrap: wrap; }
+.page-heading.gallery-banner > p, .page-heading.contact-banner > p { max-width: 600px; }
+.hero-text { background: rgba(13,52,59,.55); }
+.page-intro.hobbies-banner { background-color: #163d47; }
+.learning-card, .tech-gallery-card, .gallery-card { overflow-wrap: break-word; }
+@media (max-width: 1050px) {
+    .header-inner { justify-content: center; }
+    nav { justify-content: center; }
+    .hero, .page-intro { padding: 32px; gap: 24px; }
+}
+@media (min-width: 761px) and (max-width: 900px) {
+    .tech-gallery-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .featured-learning { grid-column: span 2; }
+}
+@media (max-width: 760px) {
+    .section, .tech-gallery, .callout { margin-top: 44px; }
+    .learning-grid, .tech-gallery-grid, .card-row, .gallery { gap: 22px; }
+    .hero, .page-intro { padding: 20px; }
+    .hero-text { padding: 18px; }
+    .learning-card, .feature-card, .small-card, .paper { min-width: 0; padding: 20px; }
+    .callout { padding: 24px; }
+    .button-row .button { max-width: 100%; }
+    .email-button { overflow-wrap: anywhere; }
+}
+/* The gallery opens a larger image on the same page. */
+.gallery-preview {
+    width: min(92vw, 980px);
+    max-width: 92vw;
+    max-height: 90vh;
+    padding: 18px;
+    border: 1px solid var(--line);
+    border-radius: 18px;
+    color: var(--text);
+    background: var(--paper);
+    box-shadow: var(--shadow);
+}
+.gallery-preview::backdrop { background: rgba(7, 18, 41, .78); }
+.gallery-preview img { display: block; width: auto; max-width: 100%; max-height: 70vh; object-fit: contain; margin: 12px auto 0; }
+.gallery-preview .clear-button { display: block; margin-left: auto; }
+.gallery-preview p { margin: 10px 0 0; text-align: center; }
